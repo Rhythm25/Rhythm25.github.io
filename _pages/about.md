@@ -4,7 +4,7 @@ title: "Ruizeng Li (李睿增)"
 ---
 
 
-I am currently a Ph.D. student at the University of Science and Technology of China (USTC), advised by Prof. [Ligang Liu](http://staff.ustc.edu.cn/~lgliu/). I also collaborate with Prof. [Beibei Wang](https://wangningbei.github.io/) on research projects. Previously, I received my Bachelor's degree from USTC in 2021. My research interests lie in rendering in computer graphics, and I am currently working on material modeling for realistic rendering.
+I am currently a Ph.D. student at the University of Science and Technology of China (USTC), advised by Prof. [Ligang Liu](http://staff.ustc.edu.cn/~lgliu/) and Prof. [Beibei Wang](https://wangningbei.github.io/). Previously, I received my Bachelor's degree from USTC in 2021. My research interests lie in light transport and material modeling in rendering.
 
 
 <style>
@@ -29,12 +29,12 @@ Publications
         Differentiable Rendering for Specular Materials via Projected Specular Manifolds.
       </a>
     </h3>
-    <!-- <p class="paper-meta"><strong>Authors:</strong> <b>Ruizeng Li</b>, Peiqi Wang, <a href="https://wangningbei.github.io/">Beibei Wang</a>, <a href="http://staff.ustc.edu.cn/~lgliu/">Ligang Liu</a>.</p> -->
-    <p class="paper-meta"><em>Coming soon. </em></p>
-    <!-- <p class="paper-meta">
+    <p class="paper-meta"><strong>Authors:</strong> <b>Ruizeng Li</b>, Peiqi Wang, <a href="https://wangningbei.github.io/">Beibei Wang</a>, <a href="http://staff.ustc.edu.cn/~lgliu/">Ligang Liu</a>.</p>
+    <p class="paper-meta"><em>ACM Transactions on Graphics (Proc. SIGGRAPH Asia), 45(6), 2026. </em></p>
+    <p class="paper-meta">
       <a href="../BPSDF/paper.pdf">Paper</a> |
       <a href="../BPSDF/Supplementary.pdf">Supplementary</a>
-    </p> -->
+    </p>
   </div>
 </div>
 
@@ -45,9 +45,6 @@ Publications
   <img src="../BPSDF/gt.png" alt="Teaser" style="width: 180px; margin-right: 20px; border-radius: 8px;">
 
   <!-- 右侧内容 -->
-
-
-
   <div>
     <h3 style="margin: 0;">
         Bidirectional Plateau-Border Scattering Distribution Function for Realistic and Efficient Foam Rendering.
