@@ -31,13 +31,28 @@ Publications
     </h3>
     <p class="paper-meta"><strong>Authors:</strong> <b>Ruizeng Li</b>, Peiqi Wang, <a href="https://wangningbei.github.io/">Beibei Wang</a>, <a href="http://staff.ustc.edu.cn/~lgliu/">Ligang Liu</a>.</p>
     <p class="paper-meta"><em>ACM Transactions on Graphics (Proc. SIGGRAPH Asia), 45(6), 2026. </em></p>
-    <p class="paper-meta">
-      <a href="../BPSDF/paper.pdf">Paper</a> |
-      <a href="../BPSDF/Supplementary.pdf">Supplementary</a>
-    </p>
   </div>
 </div>
 
+
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <!-- 左侧图片 -->
+  <img src="../NeuralSS/teaser.png" alt="Teaser" style="width: 180px; margin-right: 20px; border-radius: 8px;">
+
+  <!-- 右侧内容 -->
+  <div>
+    <h3 style="margin: 0;">
+      <a href="https://orcid.org/0000-0003-1933-7319" target="_blank" style="text-decoration: none; color: black;">
+        Neural Subsurface Scattering via Angular Distribution Priors.
+      </a>
+    </h3>
+    <p class="paper-meta"><strong>Authors:</strong> Conghui Hao, <a href="https://www.bearprin.com/">Zixiong Wang</a>, <b>Ruizeng Li</b>, Jian Yang, <a href="https://wangningbei.github.io/">Beibei Wang</a>.</p>
+    <p class="paper-meta"><em>Computer Graphics Forum e70661, 2026. </em></p>
+    <p class="paper-meta">
+      <a href="../NeuralSS/NeuralSS_paper.pdf">Paper</a>
+    </p>
+  </div>
+</div>
 
 
 <div style="display: flex; align-items: center; margin-bottom: 20px;">
